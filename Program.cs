@@ -5,7 +5,7 @@ namespace InventorySystem
 {
     class Program
     {
-        static void Main(string[] args)
+        void Main(string[] args)
         {
             Player hero = new Player("Alexander");
 
@@ -30,4 +30,5 @@ namespace InventorySystem
             hero.Inventory.ShowInventory();
         }
     }
+
 }
