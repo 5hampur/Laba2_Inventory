@@ -6,7 +6,7 @@ namespace InventorySystem
 {
     public class Inventory
     {
-        private readonly List<Item> _items = new List<Item>();
+        private List<Item> _items = new List<Item>();
 
         public void AddItem(Item item) => _items.Add(item);
         public void Remove(Item item) => _items.Remove(item);
@@ -18,4 +18,5 @@ namespace InventorySystem
                 Console.WriteLine($"- {item.Name} [{item.State.GetType().Name}]");
         }
     }
+
 }
